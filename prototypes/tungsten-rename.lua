@@ -14,10 +14,10 @@ local tungsten_recipes = Find_set(table.deepcopy(data.raw["recipe"]))
 
 for _, tungsten_prototype in ipairs(tungsten_prototypes) do
 	tungsten_prototype.localised_name = { "", "PURPLE? ", flib.of(tungsten_prototype) }
-    data.extend({tungsten_prototype})
+	data.extend({ tungsten_prototype })
 end
 
 for _, tungsten_recipe in ipairs(tungsten_recipes) do
 	tungsten_recipe.localised_name = { "", "PURPLE? ", flib.of(tungsten_recipe) }
-    data.extend({tungsten_recipe})
+	data.extend({ tungsten_recipe })
 end
