@@ -10,6 +10,7 @@ Join us in the Cursed Factorio mod development channel
 
 ### Integrated mods
 - PURPLE? tungsten
+- Cursed science names
 
 ### Dependent mods
 - Silly asteroid grabbers
