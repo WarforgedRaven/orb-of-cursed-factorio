@@ -15,3 +15,5 @@ Join us in the Cursed Factorio mod development channel
 ### Dependent mods
 - Silly asteroid grabbers
 - Research jumpscare
+- Demolipedes
+- Mysterious beacon
