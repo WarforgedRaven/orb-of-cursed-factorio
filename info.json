@@ -1,6 +1,6 @@
 {
     "name": "orb-of-cursed-factorio",
-    "version": "0.0.2",
+    "version": "0.0.3",
     "title": "Orb of Cursed Factorio",
     "description": "Main modpack for Orb of Meat's Cursed Factorio",
     "author": "Warforged_Raven",
@@ -10,7 +10,8 @@
         "space-age >= 2.0",
         "flib >= 0.17.2",
 
-        "silly-asteroid-grabbers >= 2.1.2",
-        "research-jumpscare >= 0.0.1"
+        "silly-asteroid-grabbers",
+        "research-jumpscare",
+        "mysterious-beacon"
     ]
 }
